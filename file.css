@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin:0
+}
+.con{
+    background-image: url(Images/BG.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+.stars{
+    background-image: url(Images/Stars.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+}
+
+.navright {
+  display: flex;
+  gap:  40px;
+  align-items: center;
+  padding-bottom: 12px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 17.92px;
+}
+
+.navright>button{
+    padding: 10px 25px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background: radial-gradient(circle at 50% 45%, #2FB3DD, #0A5A78 80%);
+    font-size: 15.36px;
+}
