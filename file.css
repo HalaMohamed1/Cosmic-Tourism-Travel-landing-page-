@@ -2,6 +2,10 @@
     padding: 0;
     margin:0
 }
+body {
+  font-family: 'Figtree', sans-serif;
+}
+
 .con{
     background-image: url(Images/BG.jpg);
     background-size:cover;
@@ -44,4 +48,54 @@ a{
     color: white;
     background: radial-gradient(circle at 50% 45%, #2FB3DD, #0A5A78 80%);
     font-size: 15.36px;
+}
+
+.hero{
+    width: 100%;
+    text-align: center;
+    position: relative;
+}
+
+.hero>p{
+    color: white;
+    font-size: 70px;
+    text-align: center;
+    margin-top: -20px;
+
+}
+
+.astro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero>.astro>img{
+    
+    margin-top: -178px;
+    margin-left:30px;
+    width: 80%;
+
+}
+
+.hero>.footerhero>button{
+    position: absolute;
+    padding: 10px 30px;
+    margin-top: -140px;
+    margin-left: -95px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background: radial-gradient(circle at 50% 45%, #2FB3DD, #0A5A78 80%);
+    font-size: 15.36px;
+}
+.hero>.footerhero>button>img{
+    margin-left: 10px;
+    margin-bottom: -2px;
+}
+
+.astro>.socialmicons{
+    display: flex;
+    flex-direction: column;
+    margin-top: -170px
 }
