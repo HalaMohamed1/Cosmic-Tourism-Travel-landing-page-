@@ -11,14 +11,14 @@ body {
     background-size:cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 100vh;
+    min-height: 300vh;
 }
 .stars{
     background-image: url(Images/Stars.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 100vh;
+    min-height: 300vh;
 }
 
 .nav {
@@ -98,4 +98,97 @@ a{
     display: flex;
     flex-direction: column;
     margin-top: -170px
+}
+
+.sec2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.sec2> .left > .head{
+    color: white;
+    margin-left: 60px;
+    margin-right: 100px;
+    font-size: 40px;
+}
+
+
+.sec2> .left > .body{
+    color: white;
+    margin-left: 60px;
+    margin-right: 100px
+}
+
+.sec2> .left > .buttons{
+    color: white;
+    margin-left: 60px;
+    margin-right: 100px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    
+
+}
+
+.buttons> .b1> button{
+    
+    padding: 10px 30px;
+    border-radius: 30px;
+    border: 2px solid #149CCD;
+    background: transparent;
+    color: #149CCD;
+    font-size: 15.36px;
+
+}
+
+.buttons> .b2> button{
+    
+    padding: 10px 30px;
+    border-radius: 30px;
+    border: none;
+    color:white;
+    background: radial-gradient(circle at 50% 45%, #2FB3DD, #0A5A78 80%);
+    font-size: 15.36px;
+
+}
+
+.sec2>.right>img{
+    margin-right: -30px;
+}
+.sec3>.links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.sec3{
+    width: 80%;
+    margin: auto;
+}
+
+
+
+.d{
+    color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: -30px;
+    text-align: center;
+    font-size: larger;
+}
+
+.dd{
+    color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 15px;
+    gap: 100px;
+    text-align: center;
+    margin-left: 35px;
+    margin-right: 40px;
 }
